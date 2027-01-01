@@ -1,1 +1,2 @@
-testaaa
+#!/usr/bin/env bash
+echo working
